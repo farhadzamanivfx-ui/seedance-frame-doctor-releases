@@ -4,6 +4,14 @@ Free Windows tool that repairs frame-timing artifacts in Seedance clips: dropped
 
 **[Download SeedanceFrameDoctor.exe](https://github.com/farhadzamanivfx-ui/seedance-frame-doctor-releases/releases/latest/download/SeedanceFrameDoctor.exe)**
 
+## Dropped frames, fixed (Seedance 2.5)
+
+![Seedance 2.5 output jumps where frames are missing; Frame Doctor rebuilds them](docs/seedance-2.5-dropped-frames.gif)
+
+## The app
+
+<img src="docs/screenshot.png" width="420" alt="Seedance Frame Doctor v2 window">
+
 Website: https://farhadzamani.com/tools/seedance-frame-doctor/
 
 Single `.exe`, nothing to install. This repository holds the released builds only.
